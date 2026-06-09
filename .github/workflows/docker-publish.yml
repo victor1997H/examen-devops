@@ -26,10 +26,10 @@ jobs:
 
       - name: Build Docker Image
         run: |
-          docker build -t ghcr.io/victor199h/examen-devops:2.0.0 .
-          docker build -t ghcr.io/victor199h/examen-devops:latest .
+          docker build -t ghcr.io/victor1997h/examen-devops:2.0.0 .
+          docker build -t ghcr.io/victor1997h/examen-devops:latest .
 
       - name: Push Docker Image
         run: |
-          docker push ghcr.io/victor199h/examen-devops:2.0.0
-          docker push ghcr.io/victor199h/examen-devops:latest
+          docker push ghcr.io/victor1997h/examen-devops:2.0.0
+          docker push ghcr.io/victor1997h/examen-devops:latest
